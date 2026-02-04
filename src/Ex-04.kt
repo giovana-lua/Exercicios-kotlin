@@ -1,0 +1,9 @@
+fun main() {
+
+    val numero = 6
+
+     for ( i in 1..10)
+        println( "$numero x $i = ${numero * i}" )
+
+
+}
